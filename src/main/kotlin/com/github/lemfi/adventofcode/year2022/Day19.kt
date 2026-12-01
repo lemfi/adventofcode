@@ -111,7 +111,7 @@ object Day19 {
                     if (!treatedBags.contains(hash())) {
                         treatedBags.add(hash())
                         if (time == 0) maxGeodes =
-                            if (maxGeodes == null) this else if (geode > maxGeodes!!.geode) this else maxGeodes
+                            if (maxGeodes == null) this else if (geode > maxGeodes.geode) this else maxGeodes
                         else if (canBuildGeodeRobot(blueprint)) {
                             bags.addIfNotIn(
                                 copy(

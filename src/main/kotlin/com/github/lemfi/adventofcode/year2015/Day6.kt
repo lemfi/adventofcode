@@ -55,8 +55,6 @@ object Day6 {
                 is Toggle -> playAction(action.from, action.to) { x, y ->
                     if (!on.remove(Coordinate(x, y))) on.add(Coordinate(x, y))
                 }
-
-                else -> error("hmm...")
             }
         }
         on.size
@@ -88,7 +86,6 @@ object Day6 {
                                 is On -> coordinates.value++
                                 is Toggle -> coordinates.value += 2
                                 is Off -> if (coordinates.value > 0) coordinates.value--
-                                else -> {}
                             }
                         }
                 }

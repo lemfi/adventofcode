@@ -51,7 +51,7 @@ object Day24 {
             .replace("--", "-")
             .split("-")
             .filterNot { it.isBlank() }
-            .map { Direction.valueOf(it.toUpperCase()) }
+            .map { Direction.valueOf(it.uppercase()) }
     }
 
     fun List<Direction>.toSmallestPath(): List<Direction> = toMutableList().apply {

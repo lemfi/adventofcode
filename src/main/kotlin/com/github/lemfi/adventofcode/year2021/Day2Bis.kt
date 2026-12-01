@@ -58,7 +58,6 @@ object Day2Bis {
             return when (this) {
                 is ResultHolderStar1 -> ResultHolderStar1(x + move, y)
                 is ResultHolderStar2 -> ResultHolderStar2(x + move, y - aim * move, aim)
-                else -> error("Hmm")
             }
         }
     }
@@ -69,7 +68,6 @@ object Day2Bis {
             when (this) {
                 is ResultHolderStar2 -> ResultHolderStar2(x, y, aim + move)
                 is ResultHolderStar1 -> ResultHolderStar1(x, y - move)
-                else -> error("Hmm")
             }
     }
 
@@ -79,7 +77,6 @@ object Day2Bis {
             when (this) {
                 is ResultHolderStar1 -> ResultHolderStar1(x, y + move)
                 is ResultHolderStar2 -> ResultHolderStar2(x, y, aim - move)
-                else -> error("Hmm")
             }
     }
 

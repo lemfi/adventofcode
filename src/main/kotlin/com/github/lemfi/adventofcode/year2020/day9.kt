@@ -47,7 +47,7 @@ object Day9 {
         }
     }
 
-    infix tailrec fun List<Long>.`to first contigous entries that sums to`(sum: Long): List<Long> {
+    infix fun List<Long>.`to first contigous entries that sums to`(sum: Long): List<Long> {
 
         return if (isEmpty()) emptyList()
         else {

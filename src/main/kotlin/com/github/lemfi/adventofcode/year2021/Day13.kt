@@ -31,7 +31,7 @@ object Day13 {
     }
 
     private fun String.toGrid() =
-        lines().map { it.split(",").let { Point(it.first().toString().toInt(), it.last().toString().toInt()) } }.toSet()
+        lines().map { it.split(",").let { Point(it.first().toInt(), it.last().toInt()) } }.toSet()
 
     private fun String.toInstructions() =
         lines().map {

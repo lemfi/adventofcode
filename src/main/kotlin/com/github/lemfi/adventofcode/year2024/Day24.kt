@@ -64,18 +64,18 @@ object Day24 {
 
                         if (rest != null) {
                             fixedConnections
-                                .firstOrNull { it.matches(rest!!, add.output, Logic.XOR) }
+                                .firstOrNull { it.matches(rest, add.output, Logic.XOR) }
                                 ?: run {
                                     fixedConnections =
-                                        fixedConnections.fix(add.output, rest!!, Logic.XOR, switchedOutputs)
+                                        fixedConnections.fix(add.output, rest, Logic.XOR, switchedOutputs)
                                     error("No XOR between $rest and ${add.output}")
                                 }
 
                             val rest1 = fixedConnections
-                                .firstOrNull { it.matches(add.output, rest!!, Logic.AND) }
+                                .firstOrNull { it.matches(add.output, rest, Logic.AND) }
                                 ?: run {
                                     fixedConnections =
-                                        fixedConnections.fix(add.output, rest!!, Logic.AND, switchedOutputs)
+                                        fixedConnections.fix(add.output, rest, Logic.AND, switchedOutputs)
                                     error("No AND between $rest and ${add.output}")
                                 }
 
