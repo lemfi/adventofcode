@@ -1,5 +1,8 @@
 package com.github.lemfi.adventofcode.stuff
 
+import kotlin.math.abs
+import kotlin.math.pow
+
 data class Coordinate(val x: Int, val y: Int) {
 
     fun to(direction: Direction8, distance: Int = 1): Coordinate =
@@ -33,6 +36,7 @@ data class Coordinate(val x: Int, val y: Int) {
     fun neighbors4() = Direction4.entries.map { to(it) }
 
     fun neighbors8() = Direction8.entries.map { to(it) }
+
 }
 
 enum class Direction8 {

@@ -7,11 +7,165 @@ class Day03Test {
 
     @Test
     fun star1() {
-        Assertions.assertEquals(0, Day03.star1(null))
+        Assertions.assertEquals(
+            1, Day03.star1(
+                """#...#
+.....
+.....
+.....
+#...#"""
+            )
+        )
+
+        Assertions.assertEquals(
+            1, Day03.star1(
+                """.#..#
+.....
+.....
+.#..#
+....."""
+            )
+        )
+
+        Assertions.assertEquals(
+            1, Day03.star1(
+                """.....
+.....
+.##..
+.##..
+....."""
+            )
+        )
+
+        Assertions.assertEquals(
+            1, Day03.star1(
+                """#.###
+.##.#
+##.##
+.#.#.
+.##.#"""
+            )
+        )
+
+        Assertions.assertEquals(
+            2, Day03.star1(
+                """#..#
+.##.
+.##.
+#..#"""
+            )
+        )
+
+        Assertions.assertEquals(
+            2, Day03.star1(
+                """#...#
+.....
+..#.#
+.....
+#.#.#"""
+            )
+        )
+
+        Assertions.assertEquals(
+            2, Day03.star1(
+                """#...#..
+.......
+..#...#
+.......
+#...#..
+.......
+..#...#"""
+            )
+        )
+
+        Assertions.assertEquals(
+            2, Day03.star1(
+                """.##..
+.##.#
+.....
+#.##.
+..##."""
+            )
+        )
+
+        Assertions.assertEquals(
+            5, Day03.star1(
+                """#.#.#
+.....
+#.#.#
+.....
+#.#.#"""
+            )
+        )
+
+        Assertions.assertEquals(
+            30, Day03.star1(
+                """#####
+#####
+#####
+#####
+#####"""
+            )
+        )
     }
 
     @Test
     fun star2() {
-        Assertions.assertEquals(0, Day03.star2(null))
+        Assertions.assertEquals(1, Day03.star2("""#...#
+.....
+.....
+.....
+#...#"""))
+
+        Assertions.assertEquals(1, Day03.star2(""".#...
+....#
+.....
+#....
+...#."""))
+
+        Assertions.assertEquals(1, Day03.star2("""..#..
+.....
+#...#
+.....
+..#.."""))
+
+        Assertions.assertEquals(1, Day03.star2("""....#..
+.......
+#......
+.......
+......#
+.......
+..#...."""))
+
+        Assertions.assertEquals(6, Day03.star2("""#..#..#
+.......
+.......
+#..#..#
+.......
+.......
+#..#..#"""))
+
+        Assertions.assertEquals(6, Day03.star2("""..#....
+....#..
+.#....#
+...#...
+#....#.
+..#....
+....#.."""))
+
+        Assertions.assertEquals(5, Day03.star2("""#.###
+.##.#
+##.##
+.#.#.
+.##.#"""))
+
+        Assertions.assertEquals(196, Day03.star2("""#######
+#######
+#######
+#######
+#######
+#######
+#######"""))
+
     }
 }
